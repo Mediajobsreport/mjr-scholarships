@@ -1,37 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T21:25:57.600Z",
-  "count": 123,
+  "generatedAt": "2026-12-02T05:47:36.375Z",
+  "count": 122,
   "records": [
-    {
-      "id": "hagan-scholarship-2027",
-      "title": "Hagan Scholarship",
-      "provider": "Hagan Scholarship Foundation",
-      "programGroup": "general",
-      "categories": [
-        "Any Major",
-        "Academic Achievement",
-        "Financial Need"
-      ],
-      "award": "Up to $7,500 per semester plus additional benefits",
-      "deadline": "2026-12-01",
-      "opens": "2026-09-01",
-      "educationLevels": [
-        "High School"
-      ],
-      "states": [
-        "Nationwide"
-      ],
-      "institutionSpecific": false,
-      "institution": null,
-      "summary": "Nationwide need-based merit scholarship designed to help recipients graduate college debt-free.",
-      "eligibility": "Graduating U.S. high school students meeting the program's GPA, household-income, employment and college-enrollment requirements.",
-      "url": "https://haganscholarships.org/",
-      "sourceUrl": "https://haganscholarships.org/timeline/",
-      "verifiedOn": "2026-09-07",
-      "recurring": true,
-      "featured": true
-    },
     {
       "id": "southeast-emmy-2027",
       "title": "Southeast EMMY Scholarships",
