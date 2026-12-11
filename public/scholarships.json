@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:33:53.993Z",
-  "count": 122,
+  "generatedAt": "2026-12-11T21:39:47.532Z",
+  "count": 130,
   "records": [
     {
       "id": "southeast-emmy-2027",
@@ -87,7 +87,7 @@
       "eligibility": "Class of 2028 students who are U.S. citizens, have at least a 3.7 unweighted GPA and demonstrate leadership and community service.",
       "url": "https://www.bryancameroneducationfoundation.org/scholarship",
       "sourceUrl": "https://www.bryancameroneducationfoundation.org/faq",
-      "verifiedOn": "2026-09-07",
+      "verifiedOn": "2026-12-11",
       "recurring": true,
       "featured": true
     },
@@ -181,7 +181,7 @@
       "eligibility": "Requirements and deadlines vary; many opportunities require AAJA membership and demonstrated commitment to journalism and AAPI communities.",
       "url": "https://www.aaja.org/news-and-resources/scholarships-internships/",
       "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/",
-      "verifiedOn": "2026-09-07",
+      "verifiedOn": "2026-12-11",
       "recurring": true,
       "featured": true
     },
@@ -1389,8 +1389,180 @@
       "eligibility": "Eligibility varies by award and includes graduating high school seniors plus qualifying Burger King employees and their families.",
       "url": "https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars",
       "sourceUrl": "https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars",
-      "verifiedOn": "2026-09-07",
+      "verifiedOn": "2026-12-11",
       "recurring": true,
+      "featured": false
+    },
+    {
+      "id": "aaja-whca-scholarship-2027",
+      "title": "AAJA–White House Correspondents’ Association Scholarship",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity"
+      ],
+      "award": "$6,500",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "College"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Tuition and other education expenses, plus a year of mentorship from a White House correspondent.",
+      "eligibility": "Current students at accredited U.S. colleges or universities with active AAJA membership.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/whca-scholarship/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/whca-scholarship/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-al-young-sports-journalism-scholarship-2027",
+      "title": "Al Young Sports Journalism Scholarship",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity"
+      ],
+      "award": "$2,500",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "College"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Education funding for a student pursuing sports journalism.",
+      "eligibility": "Full-time undergraduates of Asian or Pacific Islander descent with active AAJA membership and a GPA of at least 3.0.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/al-young-sports-journalism-scholarship/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/al-young-sports-journalism-scholarship/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-anna-chennault-scholarship-2027",
+      "title": "Anna Chennault Scholarship",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity"
+      ],
+      "award": "$5,000 plus convention support",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "Graduate"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Funding and convention mentorship for a graduate student pursuing journalism.",
+      "eligibility": "Full-time graduate students with active AAJA membership. See the provider for the required original journalism submission.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/anna-chennault-scholarship/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/anna-chennault-scholarship/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-michael-kim-journalism-fellowship-2027",
+      "title": "Michael Kim Journalism Fellowship",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity",
+        "Television & Video"
+      ],
+      "award": "$2,500",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "Graduate",
+        "Early Career"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Career support for an early-career broadcast journalist or graduate student.",
+      "eligibility": "Active AAJA members in graduate study or early in an electronic media career. Review the provider’s experience requirements.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/michael-kim-journalism-fellowship/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/michael-kim-journalism-fellowship/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-vincent-chin-scholarship-and-internship-2027",
+      "title": "Vincent Chin Memorial Scholarship and Internship",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity",
+        "Digital Media"
+      ],
+      "award": "$1,500",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "College"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Community journalism scholarship with a hybrid internship at the Vincent Chin Institute.",
+      "eligibility": "Current students at accredited U.S. colleges or universities with active AAJA membership. Juniors and seniors receive preference.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/vincent-chin-scholarship-and-internship/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/vincent-chin-scholarship-and-internship/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-william-woo-print-and-online-news-internship-grant-2027",
+      "title": "William Woo Print and Online News Internship Grant",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity",
+        "Digital Media"
+      ],
+      "award": "$2,000",
+      "deadline": "2027-01-20",
+      "opens": null,
+      "educationLevels": [
+        "College"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Living and transportation support during a print or digital news internship.",
+      "eligibility": "Full-time undergraduates at accredited U.S. institutions pursuing print or digital journalism. The provider requires internship verification.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/william-woo-print-and-online-news-internship-grant/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/william-woo-print-and-online-news-internship-grant/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
       "featured": false
     },
     {
@@ -1419,7 +1591,7 @@
       "eligibility": "Eligibility varies by program and generally requires broadcast study at an Oklahoma college or university.",
       "url": "https://oabok.org/careerseducation/scholarships/",
       "sourceUrl": "https://oabok.org/careerseducation/scholarships/",
-      "verifiedOn": "2026-09-07",
+      "verifiedOn": "2026-12-11",
       "recurring": true,
       "featured": false
     },
@@ -1450,8 +1622,67 @@
       "eligibility": "Requirements vary; programs generally consider financial need, perseverance, integrity, academics and community involvement.",
       "url": "https://horatioalger.org/scholarships-and-services/undergraduate-scholarships/",
       "sourceUrl": "https://scholars.horatioalger.org/scholarships/",
-      "verifiedOn": "2026-09-07",
+      "verifiedOn": "2026-12-11",
       "recurring": true,
+      "featured": false
+    },
+    {
+      "id": "aaja-broadcast-news-internship-grants-2-2027",
+      "title": "Sam Chu Lin Broadcast News Internship Grant",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity",
+        "Television & Video"
+      ],
+      "award": "$1,000",
+      "deadline": "2027-04-28",
+      "opens": null,
+      "educationLevels": [
+        "College",
+        "Early Career"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Living and transportation support during a broadcast news internship.",
+      "eligibility": "Active AAJA members enrolled full time or who graduated within the past year. A summer internship must be verified by May 31, 2027.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/broadcast-news-internship-grants-2/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/broadcast-news-internship-grants-2/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
+      "featured": false
+    },
+    {
+      "id": "aaja-stanford-chen-internship-grant-2027",
+      "title": "Stanford Chen Internship Grants",
+      "provider": "Asian American Journalists Association",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Diversity & Identity"
+      ],
+      "award": "$1,500 each for up to two recipients",
+      "deadline": "2027-04-28",
+      "opens": null,
+      "educationLevels": [
+        "College",
+        "Graduate"
+      ],
+      "states": [
+        "Nationwide"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "summary": "Living-expense support for journalism interns, with priority for placements at small or midsize outlets.",
+      "eligibility": "Full-time college juniors, seniors or graduate students with active AAJA membership and a secured summer news internship.",
+      "url": "https://www.aaja.org/news-and-resources/scholarships-internships/stanford-chen-internship-grant/",
+      "sourceUrl": "https://www.aaja.org/news-and-resources/scholarships-internships/stanford-chen-internship-grant/",
+      "verifiedOn": "2026-12-11",
+      "recurring": false,
       "featured": false
     },
     {
