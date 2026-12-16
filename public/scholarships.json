@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T05:08:57.526Z",
-  "count": 130,
+  "generatedAt": "2026-12-16T03:44:27.913Z",
+  "count": 129,
   "records": [
     {
       "id": "southeast-emmy-2027",
@@ -1360,38 +1360,6 @@
       "verifiedOn": "2026-09-07",
       "recurring": true,
       "featured": true
-    },
-    {
-      "id": "burger-king-scholars-2027",
-      "title": "Burger King Scholars Program",
-      "provider": "Burger King Foundation",
-      "programGroup": "general",
-      "categories": [
-        "Any Major",
-        "Academic Achievement",
-        "Community Service",
-        "Employer, Union & Family Affiliations"
-      ],
-      "award": "Awards vary; top awards reach $60,000",
-      "deadline": "2026-12-15",
-      "opens": "2026-10-15",
-      "educationLevels": [
-        "High School",
-        "College",
-        "Technical School"
-      ],
-      "states": [
-        "Nationwide"
-      ],
-      "institutionSpecific": false,
-      "institution": null,
-      "summary": "Scholarships for high school seniors and eligible Burger King employees and family members.",
-      "eligibility": "Eligibility varies by award and includes graduating high school seniors plus qualifying Burger King employees and their families.",
-      "url": "https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars",
-      "sourceUrl": "https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars",
-      "verifiedOn": "2026-12-11",
-      "recurring": true,
-      "featured": false
     },
     {
       "id": "aaja-whca-scholarship-2027",
