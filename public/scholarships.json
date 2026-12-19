@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:01:10.941Z",
-  "count": 129,
+  "generatedAt": "2026-12-19T12:04:18.455Z",
+  "count": 131,
   "records": [
     {
       "id": "southeast-emmy-2027",
@@ -1362,6 +1362,38 @@
       "featured": true
     },
     {
+      "id": "jbf-harry-reagan-spring-2027",
+      "title": "Harry Reagan Memorial Scholarship (Spring 2027)",
+      "provider": "Jacksonville Broadcasters Foundation",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Radio & Podcasting",
+        "Television & Video",
+        "Public Relations & Communications"
+      ],
+      "award": "$1,000",
+      "educationLevels": [
+        "College",
+        "Graduate"
+      ],
+      "states": [
+        "Florida",
+        "Georgia"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "eligibility": "Undergraduate and graduate students at accredited colleges or universities pursuing broadcasting, journalism or communications, with at least a 3.0 GPA and residence in or near the Jacksonville, Florida, media market. Residency is subject to committee approval.",
+      "url": "https://jaxbroadcasters.org/scholarships/",
+      "sourceUrl": "https://jaxbroadcasters.org/scholarships/",
+      "verifiedOn": "2026-12-19",
+      "recurring": true,
+      "featured": false,
+      "deadline": "2026-12-31",
+      "opens": null,
+      "summary": "One $1,000 award for a student preparing for a broadcasting, journalism or communications career during the spring semester."
+    },
+    {
       "id": "aaja-whca-scholarship-2027",
       "title": "AAJA–White House Correspondents’ Association Scholarship",
       "provider": "Asian American Journalists Association",
@@ -1652,6 +1684,38 @@
       "verifiedOn": "2026-12-11",
       "recurring": false,
       "featured": false
+    },
+    {
+      "id": "jbf-harry-reagan-fall-2027",
+      "title": "Harry Reagan Memorial Scholarship (Fall 2027)",
+      "provider": "Jacksonville Broadcasters Foundation",
+      "programGroup": "media",
+      "categories": [
+        "Journalism & News",
+        "Radio & Podcasting",
+        "Television & Video",
+        "Public Relations & Communications"
+      ],
+      "award": "$1,000",
+      "educationLevels": [
+        "College",
+        "Graduate"
+      ],
+      "states": [
+        "Florida",
+        "Georgia"
+      ],
+      "institutionSpecific": false,
+      "institution": null,
+      "eligibility": "Undergraduate and graduate students at accredited colleges or universities pursuing broadcasting, journalism or communications, with at least a 3.0 GPA and residence in or near the Jacksonville, Florida, media market. Residency is subject to committee approval.",
+      "url": "https://jaxbroadcasters.org/scholarships/",
+      "sourceUrl": "https://jaxbroadcasters.org/scholarships/",
+      "verifiedOn": "2026-12-19",
+      "recurring": true,
+      "featured": false,
+      "deadline": "2027-06-15",
+      "opens": "2027-04-15",
+      "summary": "One $1,000 award for a student preparing for a broadcasting, journalism or communications career during the fall semester. Applications open April 15, 2027."
     },
     {
       "id": "aaf-adcamp",
